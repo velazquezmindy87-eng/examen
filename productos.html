@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos - Tienda LUNA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="logo">Tienda K-pop LUNA</div>
+      <div class="hamburger" onclick="toggleMenu()">☰</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="ofertas.html">Ofertas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="personas.html">personas</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="productos">
+    <h1>Productos Populares</h1>
+
+    <div class="product">
+      <img src="img3.webp" alt="Álbum BTS" />
+      <h2>Pink Bloom</h2>
+      <p>¡Pink Bloom es una fragancia delicada y luminosa que combina la suavidad de las rosas rosadas con un toque fresco y juvenil. Su aroma evoca un jardín en plena primavera, lleno de pétalos suaves y brisa dulce, perfecta para quienes buscan expresar elegancia y romanticismo con un aire moderno..</p>
+      <span>$30.00</span>
+      <button>Añadir al carrito</button>
+    </div>
+
+    <div class="product">
+      <img src="img5.jpeg" alt="Funko Pop EXO" />
+      <h2>Beauty Brand</h2>
+      <p>Beauty Brand es una fragancia sofisticada y femenina inspirada en la delicadeza de los pétalos rosa. Su aroma fresco y elegante envuelve la piel con notas florales suaves y un toque de dulzura, ideal para quienes buscan proyectar belleza natural y confianza en cada momento.!</p>
+      <span>$18.00</span>
+      <button>Añadir al carrito</button>
+    </div>
+
+    <div class="product">
+      <img src="img6.jpg" alt="Lightstick Blackpink" />
+      <h2>Miss Dior</h2>
+      <p>Miss Dior es una fragancia icónica que celebra el amor y la feminidad moderna. Con un bouquet de rosas en el corazón, envuelto en notas frescas y chispeantes, esta esencia combina elegancia atemporal con un toque juvenil y seductor. Es el perfume perfecto para mujeres que irradian encanto, delicadeza y confianza en cada paso..</p>
+      <span>$40.00</span>
+      <button>Añadir al carrito</button>
+    </div>
+  </section>
+
+  <script>
+    function toggleMenu() {
+      const navLinks = document.getElementById("nav-links");
+      navLinks.classList.toggle("show");
+    }
+  </script>
+</body>
+<footer class="footer">
+  <div class="footer-container">
+    <p>&copy; <span id="year"></span> Tienda LUNA. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ofertas - Tienda K-pop LUNA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="logo">Tienda K-pop LUNA</div>
+      <div class="hamburger" onclick="toggleMenu()">☰</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="ofertas.html">Ofertas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="personas.html">personas</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="ofertas">
+    <h1>Ofertas Especiales</h1>
+    <p>No te pierdas nuestras ofertas exclusivas en productos de K-pop. ¡Compra más y ahorra más!</p>
+
+    <div class="offer">
+      <h2>¡Descuento en Álbumes!</h2>
+      <p>Compra dos álbumes de cualquier grupo y recibe un 20% de descuento.</p>
+    </div>
+
+    <div class="offer">
+      <h2>Envío Gratis</h2>
+      <p>Envío gratuito para compras superiores a $100. ¡Aprovecha ahora!</p>
+    </div>
+  </section>
+
+  <script>
+    function toggleMenu() {
+      const navLinks = document.getElementById("nav-links");
+      navLinks.classList.toggle("show");
+    }
+  </script>
+</body>
+<footer class="footer">
+  <div class="footer-container">
+    <p>&copy; <span id="year"></span> Tienda K-pop LUNA. Todos los derechos reservados.</p>
+    <p>Hecho con 💜 para fans del K-pop.</p>
+  </div>
+</footer>
+
+<script>
+  // Mostrar el año actual automáticamente
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</html>

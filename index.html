@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inicio - Tienda LUNA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-container">
+      <div class="logo">Tienda LUNA</div>
+      <div class="hamburger" onclick="toggleMenu()">☰</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="ofertas.html">Ofertas</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="personas.html">personas</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="inicio">
+    <h1>Bienvenido a nuestra Tienda LUNA</h1>
+    <p>¡Descubre los mejores productos en perfumeria! Desde perfumes hasta accesorios, aquí encontrarás lo que buscas para andar oliendo a amor siempre.</p>
+    <img src="img2.jpg" alt="Tienda K-pop" />
+  </section>
+
+  <script>
+    function toggleMenu() {
+      const navLinks = document.getElementById("nav-links");
+      navLinks.classList.toggle("show");
+    }
+  </script>
+</body>
+<footer class="footer">
+  <div class="footer-container">
+    <p>&copy; <span id="year"></span> Tienda LUNA. Todos los derechos reservados.</p>
+</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</html>
